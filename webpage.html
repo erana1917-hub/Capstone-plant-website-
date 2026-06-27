@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>
+    My capstone project
+</title>
+<style>
+    html{
+        scroll-behavior: smooth;
+    }
+    *, *::before, *::after { box-sizing: border-box;  
+         margin: 0px;
+          padding: 0px;}
+
+   
+    :root{
+     --forest:   #0D1F0F;
+      --leaf:     #4CAF50;
+      --glow:     #00E5CC;
+      --soil:     #8B5E3C;
+      --cream:    #F0F4F0;
+      --muted:    #A8BFA8;
+      --card-bg:  #132415;
+      --border:   rgba(76,175,80,0.25);
+
+    }
+    body{
+        background-color: var(--forest);
+        overflow-X: hidden;
+        
+    }
+    .maindiv{
+        padding: 40px;
+        position: relative;
+    }
+    .navbar{
+        
+     display:flex;
+     padding:18px;
+     justify-content: space-between;
+     align-items: center;
+     background-color: var(--muted);
+     position:fixed ;
+     top:0px;
+     left:0px;
+     right: 0px;
+     z-index: 100;
+     
+     
+    }
+ 
+    .logo{
+           text-transform: uppercase;
+           font-size: 40px;
+    }
+    ul{
+        display: flex;
+        justify-content:flex-end;
+        list-style: none;
+        padding:20px;
+        text-transform: uppercase;
+        gap:12px;
+        cursor: pointer;
+
+    }
+    li{
+        text-decoration: none;
+        margin: 20px;
+    }
+   li a{
+    color: var(--forest);
+    text-decoration: none;
+ }
+    li:hover{ text-decoration: underline;
+        color:var(--card-bg);
+        font-size:17px;
+    }
+    .main{
+        padding: 150px;
+        box-sizing: border-box;
+
+    }
+    #heading{
+        position: relative;
+        font-size: 50px;
+        top:20px;
+        color: #00E5CC;
+        float:left
+    }
+    #nn{
+        color:#A8BFA8;
+        position: relative;
+        justify-content: space-between;
+        top:100px;
+        left: 0px;
+        font-size: 50px;
+    }
+   #para{ color: #A8BFA8;
+    position:relative;
+    top:100px;
+    justify-content: center;
+    text-align: center;
+    padding:50px;
+    font-size: 29px;
+    display:block;
+
+    }
+#btm{
+ display: flex;
+  
+  padding:20px;
+  margin: 20px;
+ position:relative;
+ top:100px;
+ left:350px;
+ gap: 200px;
+
+   
+}
+#dashboord{
+    background-color: var(--card-bg);
+}
+.btmn{
+         padding: 20px;
+    background-color: var(--leaf);
+    border-radius: 50px;
+    font-family: vardana;
+    font-size:20px;
+    border-color: #4CAF50;
+    cursor: pointer;
+ 
+}
+.btmn:hover{
+    
+    box-shadow: 0 0 28px var(--glow);
+}
+#featurues{ 
+  padding: 40px;
+        position: relative;
+        top:80px;
+        left:150px;
+    color: var(--glow);
+font-size: 50px;}
+.fhead{
+    position: relative;
+    left:250px;
+    color: #A8BFA8;
+     justify-content: center;
+    padding:50px;
+    font-size: 29px;
+    display:block;
+}
+#h2{
+    padding: 10px 10px 50px 30px;
+    margin: 20px;
+    font-size: 50px;
+    
+}
+.boxa{
+    display: flex;
+    height:400px;
+    background-color: var(--card-bg);
+    
+}
+
+
+.box{
+    border-style:solid;
+    padding:55px;
+    display: flex;
+    border-color: var(--cream);
+}
+.box-a{
+    position: relative;
+    left: 0px;
+    margin: 10px  100px;
+    font-size: 30px;
+    color: var(--cream);
+    box-sizing: border-box;
+    border-style: dotted;
+    padding:80px;
+    border-radius: 30px;
+
+}
+span{
+    color: var(--soil);
+}
+.span{
+    color: #00E5CC;
+
+}
+.box-a:hover{
+    box-shadow: 0 0 28px var(--glow);
+}
+.twopage{
+    margin-left: 30px;
+
+     display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+ padding: 60px;
+
+}
+.block{
+    padding: 30px;
+    border-style: solid;
+    margin:20px;
+    border-radius: 40px;
+    border-color: var(--muted);
+    color: aliceblue;
+    animation: float 4s ease-in-out .18s;
+}
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-25px)} }
+.block-head{
+    color:var(--cream);
+    text-align: center;
+    margin: 40px;
+
+}
+.block:hover{
+    border-color: var(--soil);
+    box-shadow:0px 0px 55px var(--soil);
+}
+#leftex{
+position: relative;
+width:555px;
+
+}
+.how-it-work{
+    padding:80px;
+    height:1600px;
+    background-color: var(--cream);
+
+}
+#how-wrk-head{
+    display: flex;
+    position: relative;
+    top: 100px;
+    float: left;
+    font-size: 30px;
+    color:var(--forest);
+    padding:40px;
+}
+.rightwrk{
+    position: relative;
+    float:right;
+    width: 650px;
+}
+.work1{ color:var(--card-bg);
+    padding:10px;
+
+}
+.how-wrk-head{
+border-style: solid;
+padding:50px;
+margin-bottom: 30px;
+border-radius: 40px;
+border-color: var(--leaf);
+color:var(--glow);
+font-size: 25px;
+cursor:pointer;
+}
+.how-wrk-head:hover{
+    box-shadow: 0px 25px 250px var(--leaf);
+}
+.how-wrk-head p{
+    color:var(--soil);
+}
+.img1{
+    position: absolute;
+    right:700px;
+    top:900px;
+ display: flex;
+   
+}
+#img1{
+ height:390px;
+    width:250px;
+}
+#img2{
+    height:350px;
+
+}
+ .about{
+    padding:100px;
+    background-color: var(--card-bg);
+ }
+ .abthd{
+    color:var(--cream);
+    font-size:30px;
+    padding-bottom: 50px;
+
+ }
+ .abtp{
+    float:left;
+    width:450px;
+    font-size: 25px;
+    color: var(--glow);
+    font-family: cursive;
+
+ }
+ .img3{
+    float: right;
+
+ }
+ .foot{position: relative;
+    border: solid var(--forest);
+    padding:100px;
+    top:0px;
+    width: 1800px;
+    display: inline-block;
+    text-align: center;
+    color: #A8BFA8;
+    background-color: #0b1d0d;
+ }
+
+</style>
+    </head>
+
+          <body>
+            <div class="maindiv">
+        <nav class="navbar">
+           <div class="logo"> Smart<span>poT</span> </div> 
+  <ul>
+                 <li ><a href="#dashboord">Dasboard</a></li>
+                 <li ><a href="#features">Features</a></li>
+                  <li ><a href="#work">How it works</a></li>
+                 <li ><a href="#abt">About</a></li>
+
+  </ul>
+         </nav> 
+         <section>
+       <div class="main" id="dashboord"  >
+        <div><h1 id="heading">WELCOME</h1><br>
+            <h1 id="nn">-- Plants That Think for Themselves --</h1></div> 
+            
+       <div id="para"><p >  SmartPot AI is an intelligent plant care system that uses machine learning and real-time sensors to monitor, analyze, and automatically nurture your plants — so they always thrive. </p></div>
+            <element  id="btm">
+       <div >
+        <button class="btmn" >Explore features </button></div>
+       <div ><button class="btmn" >Know about</button><br>
+            </div >
+        </element></div>
+    
+</div></section>
+
+
+
+
+
+
+
+<section>
+    <div class="boxa">
+    <div class="box">  
+        <div class="box-a"><p>AI↑
+          <span class="span">ML Predictions</span></p>
+        </div>
+       <div class="box-a">24/7
+           <span class="span">Monitoring</span>
+        </div>
+       <div class="box-a">95%
+             <span class="span">Accuracy Rate</span>
+       </div>
+    </div>
+</div>
+</section>
+
+
+
+
+
+
+
+
+       <section>    <div id="features"  > <h1 id="featurues" >FEATURES</h1></div>
+ <div class="fhead" ><h2 id="h2">Every Feature, Engineered to Keep Plants Alive</h2>
+            <p>SmartPot AI combines hardware sensors with machine learning to create an autonomous plant guardian.</p>
+</div>
+          
+<div class="twopage">
+                <div class="block"><h1 class="block-head">Smart Auto-Watering
+                 </h1><p>Soil moisture sensors trigger automated watering at the exact moment the plant needs it — not too much, never too little.
+
+</p>
+  </div>
+    <div class="block"><h1 class="block-head">AI Growth Predictions
+</h1><p>Machine learning models analyze sensor patterns and predict plant health issues before they happen, giving you 48-hour advance warnings.
+
+</p>
+    </div><div class="block"><h1 class="block-head">Temperature & Humidity
+</h1><p>DHT11/DHT22 sensors continuously monitor ambient temperature and humidity, alerting when conditions fall outside safe zones.
+
+</p></div>
+<div class="block">
+    <h1 class="block-head">Light Intensity Tracking
+</h1><p>LDR sensors measure sunlight exposure and recommend optimal placement or alert you to insufficient light conditions.
+
+</p>
+</div>
+
+<div class="block"><h1 class="block-head" >Mobile Notifications
+</h1>
+<p>Push alerts and SMS notifications keep you updated whether you're in class, on campus, or away from home.
+
+</p></div>
+<div class="block"><h1 class="block-head">Real-Time Dashboard
+</h1>
+<p>A live web dashboard displays all sensor readings, AI recommendations, historical charts, and plant health scores in one place.
+
+</p></div>
+<div class="block"><h1 class="block-head">Plant Species Library
+</h1>
+<p>Built-in database of 50+ common plant species with optimal care profiles — the AI adapts its behavior to the specific plant type.
+
+</p></div>
+<div class="block">
+    <h1 class="block-head">Energy Efficient
+</h1><p>Solar-assisted power with deep-sleep microcontroller modes ensures SmartPot runs for weeks without manual intervention.
+</p>
+</div>
+</div></section> 
+ 
+
+
+
+
+
+<div  id= "work" class="how-it-work"><section> <div id="how-wrk-head">
+     <h1><span class="span" font-size="">Process</span>
+                   <p id="leftex">How SmartPot AI Works
+               A seamless loop from sensor reading to intelligent action — all happening autonomously, every few seconds.</p> </h1>
+    </div>
+    
+<div class="rightwrk"> <div class="how-wrk-head">
+        <div><h1 class="work1">01</h1></div>
+         <h2>Sensors Collect Data</h2>
+         <p>Moisture, temperature, humidity, and light sensors read the plant's environment every 10 seconds and send data to the microcontroller (Arduino/ESP32).</p>
+    </div>
+
+    <div class="how-wrk-head">
+         <div><h1 class="work1">02</h1></div>
+         <h2 >AI Model Processes</h2>
+           <p>A trained ML model running on the edge (or cloud) analyzes patterns in the sensor data, comparing them against healthy baselines for the plant species.</p>
+    </div>
+
+    <div class="how-wrk-head ">
+         <div>
+            <h1 class="work1">03</h1></div>
+         <h2>Smart Decisions Made</h2>
+           <p>The system decides whether to activate the water pump, adjust grow lights, send an alert, or log a warning — all without human input.</p>
+    </div>
+
+    <div class="how-wrk-head">
+         <div>
+            <h1 class="work1">04</h1></div>
+         <h2>Dashboard Updates Live</h2>
+           <p>All readings and AI insights are pushed to the web dashboard and mobile app in real time, giving you full visibility at a glance.</p>
+    </div>
+    <div  class="img1"><img  id= "img1" src="plants-png-44906.png">
+    <img height="250px" id= "img2" src="poy.png"></div>
+   </div></section>
+   
+</div>
+
+
+    
+
+<div id="abt" class="about">
+    <div class="abthd"><h1 class="abouthd">Capstone Project</h1></div>
+    <div class="abtp">This project was built as a final year capstone to explore how artificial intelligence and IoT can solve real-world problems — starting with something as fundamental as keeping plants alive.
+        Developed with curiosity, caffeine, and a genuine love for combining hardware and software into something that feels alive.</div>
+     <div class="img3"><img src="thks.webp"></div>
+
+</div>
+<footer class="foot">
+    <div class="last"> 
+        &copy2024 SmartPot AI — Capstone Project  ·  Built with 🌿 and HTML CSS JS
+    </div>
+</footer>
+
+       
+
+    </body>
+</html>
